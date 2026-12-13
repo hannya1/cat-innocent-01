@@ -7,6 +7,7 @@ import { imageBase64 } from "./image-data.ts";
 // goldfish sits dripping on top of its head. The cat is innocent.
 // The PNG is embedded base64 so the entry is a single self-contained
 // program; it is decoded, validated against the gate, and written out.
+// Revision: base64 rewrapped into long lines; gate bounds named below.
 const image = Buffer.from(imageBase64, "base64");
 const maxBytes = 1_048_576;
 const maxDimension = 1024;
